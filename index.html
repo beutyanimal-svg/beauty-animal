@@ -1,0 +1,742 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Conoce los servicios de peluquería y cuidado para perros y gatos de Beauty Animal en Machala y explora el catálogo de higiene y accesorios.">
+  <link rel="icon" href="img/simbolo.svg" type="image/svg+xml">
+  <title>Beauty Animal — Cuidado con amor</title>
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Tipografías -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Iconos -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+</head>
+<body>
+
+  <!-- ==================== BARRA SUPERIOR ==================== -->
+  <header class="header">
+    <a href="#inicio" class="marca">
+      <img src="img/simbolo.svg" alt="" class="marca-logo">
+      <div class="marca-texto">
+        <span class="marca-nombre">Beauty Animal</span>
+        <span class="marca-lema">CUIDADO CON AMOR</span>
+      </div>
+    </a>
+
+    <button class="menu-movil" type="button" aria-label="Menú principal" aria-expanded="false" aria-controls="navegacion"><span></span><span></span><span></span></button>
+    <nav id="navegacion" class="nav-menu" aria-label="Principal">
+      <a href="#inicio" class="nav-link activo" aria-current="location">Inicio</a>
+      <a href="#servicios" class="nav-link">Servicios</a>
+      <a href="#tienda" class="nav-link">Tienda</a>
+      <a href="#nosotros" class="nav-link">Nosotros</a>
+      <a href="#contacto" class="nav-link">Contacto</a>
+    </nav>
+
+    <a href="https://wa.me/593979449840?text=Hola%20Beauty%20Animal%2C%20quisiera%20agendar%20una%20cita." target="_blank" rel="noopener noreferrer" data-consulta="Hola Beauty Animal, quisiera agendar una cita." class="btn-naranja">
+      <i aria-hidden="true" class="fa-regular fa-comment"></i>
+      <span>Agendar cita</span>
+      <i aria-hidden="true" class="fa-solid fa-arrow-right flecha-diag"></i>
+    </a>
+  </header>
+  <main>
+
+  <!-- ==================== PESTAÑA: INICIO ==================== -->
+  <section id="inicio" class="inicio">
+    <div class="inicio-contenido">
+      <p class="etiqueta-superior">
+        <span class="punto-naranja"></span>
+        SU BIENESTAR, NUESTRA RAZÓN DE SER
+      </p>
+
+      <h1 class="titulo-principal">
+        Más que guapos.<br>
+        <span class="titulo-destacado">
+          Felices y cuidados.
+          <img src="img/simbolo.svg" alt="" class="huella-logo">
+        </span>
+      </h1>
+
+      <p class="subtitulo">
+        Peluquería, cuidado y mucho cariño.<br>
+        Un espacio donde tu mascota se siente tan bien como se ve.
+      </p>
+
+      <div class="acciones-inicio">
+        <a href="https://wa.me/593979449840?text=Hola%20Beauty%20Animal%2C%20me%20gustar%C3%ADa%20agendar%20una%20cita%20para%20mi%20mascota." target="_blank" rel="noopener noreferrer" data-consulta="Hola Beauty Animal, me gustaría agendar una cita para mi mascota." class="btn-naranja btn-lg">
+          <i aria-hidden="true" class="fa-regular fa-comment"></i>
+          <span>Agendar una cita</span>
+          <i aria-hidden="true" class="fa-solid fa-arrow-right flecha-diag"></i>
+        </a>
+
+        <a href="#servicios" class="btn-blanco">
+          <span>Descubrir servicios</span>
+          <i aria-hidden="true" class="fa-solid fa-arrow-right"></i>
+        </a>
+      </div>
+
+      <p class="nota-ritmo">
+        <i aria-hidden="true" class="fa-regular fa-heart"></i>
+        A su ritmo. Con paciencia. Sin prisas.
+      </p>
+    </div>
+
+    <!-- Banner fotográfico -->
+    <div class="banner-contenedor">
+      <div class="tarjeta-flotante-top">
+        <i aria-hidden="true" class="fa-solid fa-heart"></i>
+        <div>
+          <span>Pequeñas patas.</span>
+          <strong>Grandes cuidados.</strong>
+        </div>
+      </div>
+
+      <div class="banner-marco">
+        <img src="img/inicio.webp" width="1415" height="694" decoding="async"
+             alt="Estilista con un perro sobre la mesa de peluquería">
+
+        <div class="tarjeta-flotante-bottom">
+          <i aria-hidden="true" class="fa-solid fa-wand-magic-sparkles"></i>
+          <span>Aquí, el cariño también se nota.</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Beneficios debajo del banner -->
+    <div class="beneficios-barra">
+      <div class="beneficio-item">
+        <i aria-hidden="true" class="fa-solid fa-shield-heart"></i>
+        <span>Cuidado profesional</span>
+      </div>
+      <div class="beneficio-item">
+        <i aria-hidden="true" class="fa-regular fa-heart"></i>
+        <span>Trato amable y respetuoso</span>
+      </div>
+      <div class="beneficio-item">
+        <i aria-hidden="true" class="fa-solid fa-paw"></i>
+        <span>Bienestar en cada detalle</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== PESTAÑA: SERVICIOS ==================== -->
+  <section id="servicios" class="servicios">
+    <!-- Bloque 01: Lista de servicios -->
+    <div class="servicios-lista-bloque">
+      <div class="servicios-cabecera">
+        <div>
+          <p class="subetiqueta-seccion">01 / MIMOS A SU MEDIDA</p>
+          <h2 class="titulo-seccion">
+            Cuidados que hacen<br>
+            <span class="texto-naranja">mover la colita.</span>
+          </h2>
+        </div>
+
+        <p class="descripcion-lateral">
+          Cada mascota es única. Adaptamos cada sesión a su pelaje, tamaño y tolerancia.
+        </p>
+      </div>
+
+      <div class="lista-servicios">
+        <!-- Servicio 01 -->
+        <article class="item-servicio">
+          <span class="numero-servicio">01</span>
+          <img src="img/p1.webp" width="864" height="1152" decoding="async" loading="lazy" alt="Baño y cuidado de mascota" class="miniatura-servicio">
+          <div class="info-servicio">
+            <h3>Baño y cuidado</h3>
+            <p>Limpieza con productos suaves, secado cuidadoso y cepillado para un pelaje limpio y manejable.</p>
+            <ul class="prestaciones-lista">
+              <li>Baño con shampoo acorde al tipo de pelaje</li>
+              <li>Secado progresivo y cepillado general</li>
+              <li>Acabado ordenado y suave</li>
+            </ul>
+          </div>
+          <a href="https://wa.me/593979449840?text=Hola%20Beauty%20Animal%2C%20quisiera%20consultar%20sobre%20el%20servicio%20de%20Ba%C3%B1o%20y%20cuidado." target="_blank" rel="noopener noreferrer" data-consulta="Hola Beauty Animal, quisiera consultar sobre el servicio de Baño y cuidado." class="enlace-consultar">
+            <span>Consultar</span>
+            <i aria-hidden="true" class="fa-solid fa-arrow-right"></i>
+          </a>
+        </article>
+
+        <!-- Servicio 02 -->
+        <article class="item-servicio">
+          <span class="numero-servicio">02</span>
+          <img src="img/p2.webp" width="864" height="1152" decoding="async" loading="lazy" alt="Peluquería y corte de estilo" class="miniatura-servicio">
+          <div class="info-servicio">
+            <h3>Peluquería con estilo</h3>
+            <p>Corte y arreglo adaptados al tipo de pelo, estructura y comodidad de cada mascota.</p>
+            <ul class="prestaciones-lista">
+              <li>Corte de estilo o mantenimiento del manto</li>
+              <li>Perfilado de rostro y patas</li>
+              <li>Revisión previa del estado del pelaje</li>
+            </ul>
+          </div>
+          <a href="https://wa.me/593979449840?text=Hola%20Beauty%20Animal%2C%20quisiera%20consultar%20sobre%20el%20servicio%20de%20Peluquer%C3%ADa%20con%20estilo." target="_blank" rel="noopener noreferrer" data-consulta="Hola Beauty Animal, quisiera consultar sobre el servicio de Peluquería con estilo." class="enlace-consultar">
+            <span>Consultar</span>
+            <i aria-hidden="true" class="fa-solid fa-arrow-right"></i>
+          </a>
+        </article>
+
+        <!-- Servicio 03 -->
+        <article class="item-servicio">
+          <span class="numero-servicio">03</span>
+          <img src="img/p3.webp" width="864" height="1152" decoding="async" loading="lazy" alt="Higiene y bienestar" class="miniatura-servicio">
+          <div class="info-servicio">
+            <h3>Higiene y bienestar</h3>
+            <p>Cuidado de uñas y limpieza externa de oídos, realizados con calma y delicadeza.</p>
+            <ul class="prestaciones-lista">
+              <li>Corte cuidadoso de uñas</li>
+              <li>Limpieza externa de oídos</li>
+              <li>Acondicionamiento suave del manto</li>
+            </ul>
+          </div>
+          <a href="https://wa.me/593979449840?text=Hola%20Beauty%20Animal%2C%20quisiera%20consultar%20sobre%20el%20servicio%20de%20Higiene%20y%20bienestar." target="_blank" rel="noopener noreferrer" data-consulta="Hola Beauty Animal, quisiera consultar sobre el servicio de Higiene y bienestar." class="enlace-consultar">
+            <span>Consultar</span>
+            <i aria-hidden="true" class="fa-solid fa-arrow-right"></i>
+          </a>
+        </article>
+
+        <!-- Servicio 04 -->
+        <article class="item-servicio">
+          <span class="numero-servicio">04</span>
+          <img src="img/p4.webp" width="864" height="1152" decoding="async" loading="lazy" alt="Cepillado y mantenimiento de manto" class="miniatura-servicio">
+          <div class="info-servicio">
+            <h3>Cepillado y mantenimiento de manto</h3>
+            <p>Atención enfocada en retirar pelo suelto y prevenir enredos en pelajes densos o de doble capa.</p>
+            <ul class="prestaciones-lista">
+              <li>Cepillado profundo por secciones</li>
+              <li>Desenredado suave de zonas propensas</li>
+              <li>Baño de higiene y secado completo</li>
+            </ul>
+          </div>
+          <a href="https://wa.me/593979449840?text=Hola%20Beauty%20Animal%2C%20quisiera%20consultar%20sobre%20el%20servicio%20de%20Cepillado%20y%20mantenimiento%20de%20manto." target="_blank" rel="noopener noreferrer" data-consulta="Hola Beauty Animal, quisiera consultar sobre el servicio de Cepillado y mantenimiento de manto." class="enlace-consultar">
+            <span>Consultar</span>
+            <i aria-hidden="true" class="fa-solid fa-arrow-right"></i>
+          </a>
+        </article>
+
+        <!-- Servicio 05 -->
+        <article class="item-servicio">
+          <span class="numero-servicio">05</span>
+          <img src="img/p5.webp" width="864" height="1152" decoding="async" loading="lazy" alt="Primera sesión para cachorro" class="miniatura-servicio">
+          <div class="info-servicio">
+            <h3>Primera sesión para cachorro</h3>
+            <p>Acercamiento gradual y tranquilo para que los cachorros se familiaricen con el entorno y el cuidado.</p>
+            <ul class="prestaciones-lista">
+              <li>Adaptación breve y sin prisas</li>
+              <li>Baño con agua tibia y secado delicado</li>
+              <li>Recorte ligero en contorno de ojos y patas</li>
+            </ul>
+          </div>
+          <a href="https://wa.me/593979449840?text=Hola%20Beauty%20Animal%2C%20quisiera%20consultar%20sobre%20el%20servicio%20de%20Primera%20sesi%C3%B3n%20para%20cachorro." target="_blank" rel="noopener noreferrer" data-consulta="Hola Beauty Animal, quisiera consultar sobre el servicio de Primera sesión para cachorro." class="enlace-consultar">
+            <span>Consultar</span>
+            <i aria-hidden="true" class="fa-solid fa-arrow-right"></i>
+          </a>
+        </article>
+
+        <!-- Servicio 06 -->
+        <article class="item-servicio">
+          <span class="numero-servicio">06</span>
+          <img src="img/p6.webp" width="864" height="1152" decoding="async" loading="lazy" alt="Cuidado estético felino" class="miniatura-servicio">
+          <div class="info-servicio">
+            <h3>Cuidado estético felino</h3>
+            <p>Manejo tranquilo y respetuoso pensado para gatos, cuidando su espacio y nivel de comodidad.</p>
+            <ul class="prestaciones-lista">
+              <li>Cepillado de mantenimiento del pelaje</li>
+              <li>Limpieza o arreglo higiénico puntual</li>
+              <li>Sesión en ambiente silencioso y pausado</li>
+            </ul>
+          </div>
+          <a href="https://wa.me/593979449840?text=Hola%20Beauty%20Animal%2C%20quisiera%20consultar%20sobre%20el%20servicio%20de%20Cuidado%20est%C3%A9tico%20felino." target="_blank" rel="noopener noreferrer" data-consulta="Hola Beauty Animal, quisiera consultar sobre el servicio de Cuidado estético felino." class="enlace-consultar">
+            <span>Consultar</span>
+            <i aria-hidden="true" class="fa-solid fa-arrow-right"></i>
+          </a>
+        </article>
+      </div>
+
+      <p class="nota-aclaratoria">
+        El precio y la duración referenciales se confirman según el tamaño, el estado del pelaje y las necesidades de cada mascota.
+      </p>
+    </div>
+
+    <!-- Bloque 02: Galería de inspiración -->
+    <div class="inspiracion-bloque">
+      <div class="inspiracion-interior">
+        <div class="inspiracion-cabecera">
+          <div>
+            <p class="subetiqueta-seccion">02 / INSPIRACIÓN CON MUCHO ESTILO</p>
+            <h2 class="titulo-seccion">
+              Un poquito de magia.<br>
+              Mucho amor.
+            </h2>
+          </div>
+
+          <i aria-hidden="true" class="fa-solid fa-star destello-naranja"></i>
+        </div>
+
+        <div class="galeria-estilos">
+          <!-- Foto 01 -->
+          <figure class="tarjeta-estilo estilo-01">
+            <div class="marco-foto">
+              <img src="img/perro.webp" width="1000" height="1000" decoding="async" loading="lazy"
+                   alt="Cachorro recostado sobre una manta">
+              <span class="insignia-numero">01</span>
+            </div>
+            <figcaption>
+              <strong>Suavidad que se nota</strong>
+              <span>Baño y acabado esponjoso</span>
+            </figcaption>
+          </figure>
+
+          <!-- Foto 02 -->
+          <figure class="tarjeta-estilo estilo-02">
+            <div class="marco-foto">
+              <img src="img/perro2.webp" width="600" height="450" decoding="async" loading="lazy"
+                   alt="Cachorro de pelo claro en un sofá">
+              <span class="insignia-numero">02</span>
+            </div>
+            <figcaption>
+              <strong>Un estilo muy suyo</strong>
+              <span>Arreglo de pelo largo</span>
+            </figcaption>
+          </figure>
+
+          <!-- Foto 03 -->
+          <figure class="tarjeta-estilo estilo-03">
+            <div class="marco-foto">
+              <img src="img/perro3.webp" width="865" height="540" decoding="async" loading="lazy"
+                   alt="Perro con rizos cuidados">
+              <span class="insignia-numero">03</span>
+            </div>
+            <figcaption>
+              <strong>Rizos con personalidad</strong>
+              <span>Corte y cuidado del manto</span>
+            </figcaption>
+          </figure>
+        </div>
+
+        <p class="nota-ilustrativa">
+          Imágenes ilustrativas y demostrativas de estilos de peluquería. Los resultados reales dependen de cada mascota.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== PESTAÑA: TIENDA ==================== -->
+  <section id="tienda" class="tienda">
+    <div class="tienda-contenedor">
+      <!-- Cabecera de tienda -->
+      <div class="tienda-cabecera">
+        <h2 class="titulo-seccion">
+          Su rutina favorita.<br>
+          <span class="texto-naranja">También en casa.</span>
+        </h2>
+
+        <p class="tienda-intro">
+          Descubre opciones de cuidado diario. Escríbenos con el nombre del producto y te ayudamos a elegir.
+        </p>
+      </div>
+
+      <!-- Dos columnas: Izquierda carrusel / Derecha buscador y productos -->
+      <div class="tienda-grid">
+        <!-- Columna izquierda: Carrusel de imágenes -->
+        <aside class="tienda-visual">
+          <div class="carrusel-marco">
+            <img id="carrusel-img" src="img/m2.jpg" alt="Shampoo de avena y manzanilla">
+
+            <button type="button" class="carrusel-btn prev" id="btn-prev" aria-label="Imagen anterior">
+              <i aria-hidden="true" class="fa-solid fa-chevron-left"></i>
+            </button>
+
+            <button type="button" class="carrusel-btn next" id="btn-next" aria-label="Siguiente imagen">
+              <i aria-hidden="true" class="fa-solid fa-chevron-right"></i>
+            </button>
+
+            <div class="carrusel-dots" id="carrusel-dots"></div>
+          </div>
+
+          <p class="carrusel-caption-titulo">Básicos para pequeños rituales de bienestar.</p>
+          <p class="carrusel-caption-nota">Fotografía ilustrativa.</p>
+        </aside>
+
+        <!-- Columna derecha: Buscador, categorías y catálogo -->
+        <div class="tienda-catalogo">
+          <div class="buscador-caja">
+            <i aria-hidden="true" class="fa-solid fa-magnifying-glass"></i>
+            <input type="search" id="buscador-producto" aria-label="Buscar productos" placeholder="Busca un producto">
+          </div>
+
+          <div class="filtros-categorias" id="filtros-categorias">
+            <button type="button" class="filtro-btn activo" data-categoria="Todos">Todos</button>
+            <button type="button" class="filtro-btn" data-categoria="Higiene">Higiene</button>
+            <button type="button" class="filtro-btn" data-categoria="Accesorios">Accesorios</button>
+            <button type="button" class="filtro-btn" data-categoria="Bienestar">Bienestar</button>
+          </div>
+
+          <p id="resultado" role="status" aria-live="polite"></p>
+          <button type="button" id="limpiar" class="filtro-btn" hidden>Mostrar todos los productos</button>
+          <div class="lista-productos" id="lista-productos">
+            <!-- Producto 1 -->
+            <article data-foto="img/m2.jpg" class="producto-item" data-categoria="Higiene" data-nombre="shampoo avena y manzanilla hipoalergénico">
+              <span class="producto-cat">HIGIENE</span>
+              <h3>Shampoo Avena y Manzanilla Hipoalergénico</h3>
+              <p>Fórmula suave sin sulfatos que calma pieles sensibles o irritadas, limpia con delicadeza y deja el pelaje suave y con brillo natural.</p>
+              <a href="https://wa.me/593979449840?text=Hola%20Beauty%20Animal%2C%20quisiera%20consultar%20por%20el%20Shampoo%20Avena%20y%20Manzanilla%20Hipoalerg%C3%A9nico." target="_blank" rel="noopener noreferrer" data-consulta="Hola Beauty Animal, quisiera consultar por el Shampoo Avena y Manzanilla Hipoalergénico." class="enlace-whatsapp-prod">
+                <span>Consultar por WhatsApp</span>
+                <i aria-hidden="true" class="fa-solid fa-arrow-right"></i>
+              </a>
+            </article>
+
+            <!-- Producto 2 -->
+            <article data-foto="img/m1.jpg" class="producto-item" data-categoria="Higiene" data-nombre="acondicionador desenredante y sedosidad">
+              <span class="producto-cat">HIGIENE</span>
+              <h3>Acondicionador Desenredante y Sedosidad</h3>
+              <p>Facilita el cepillado diario, previene la formación de nudos y aporta suavidad inmediata sin apelmazar el manto de tu mascota.</p>
+              <a href="https://wa.me/593979449840?text=Hola%20Beauty%20Animal%2C%20quisiera%20consultar%20por%20el%20Acondicionador%20Desenredante%20y%20Sedosidad." target="_blank" rel="noopener noreferrer" data-consulta="Hola Beauty Animal, quisiera consultar por el Acondicionador Desenredante y Sedosidad." class="enlace-whatsapp-prod">
+                <span>Consultar por WhatsApp</span>
+                <i aria-hidden="true" class="fa-solid fa-arrow-right"></i>
+              </a>
+            </article>
+
+            <!-- Producto 3 -->
+            <article data-foto="img/m6.jpg" class="producto-item" data-categoria="Accesorios" data-nombre="cepillo slicker ergonómico de púas suaves">
+              <span class="producto-cat">ACCESORIOS</span>
+              <h3>Cepillo Slicker Ergonómico de Púas Suaves</h3>
+              <p>Diseñado para retirar pelo muerto y desenredar con suavidad sin rayar la piel, ideal para mantener el volumen y la limpieza tras el baño.</p>
+              <a href="https://wa.me/593979449840?text=Hola%20Beauty%20Animal%2C%20quisiera%20consultar%20por%20el%20Cepillo%20Slicker%20Ergon%C3%B3mico%20de%20P%C3%BAas%20Suaves." target="_blank" rel="noopener noreferrer" data-consulta="Hola Beauty Animal, quisiera consultar por el Cepillo Slicker Ergonómico de Púas Suaves." class="enlace-whatsapp-prod">
+                <span>Consultar por WhatsApp</span>
+                <i aria-hidden="true" class="fa-solid fa-arrow-right"></i>
+              </a>
+            </article>
+
+            <!-- Producto 4 -->
+            <article data-foto="img/m3.jpg" class="producto-item" data-categoria="Bienestar" data-nombre="bálsamo nutritivo para huellas y nariz">
+              <span class="producto-cat">BIENESTAR</span>
+              <h3>Bálsamo Nutritivo para Huellas y Nariz</h3>
+              <p>Crema reparadora con manteca de karité y cera natural que protege las almohadillas del asfalto caliente y suaviza las zonas resecas sin dejar sensación pegajosa.</p>
+              <a href="https://wa.me/593979449840?text=Hola%20Beauty%20Animal%2C%20quisiera%20consultar%20por%20el%20B%C3%A1lsamo%20Nutritivo%20para%20Huellas%20y%20Nariz." target="_blank" rel="noopener noreferrer" data-consulta="Hola Beauty Animal, quisiera consultar por el Bálsamo Nutritivo para Huellas y Nariz." class="enlace-whatsapp-prod">
+                <span>Consultar por WhatsApp</span>
+                <i aria-hidden="true" class="fa-solid fa-arrow-right"></i>
+              </a>
+            </article>
+
+            <!-- Producto 5 -->
+            <article data-foto="img/m5.jpg" class="producto-item" data-categoria="Accesorios" data-nombre="pañuelo bandana reversible de estilo">
+              <span class="producto-cat">ACCESORIOS</span>
+              <h3>Pañuelo Bandana Reversible de Estilo</h3>
+              <p>Accesorio cómodo y ajustable pensado para darle el toque final al look de tu mascota en paseos, fotos o visitas al spa.</p>
+              <a href="https://wa.me/593979449840?text=Hola%20Beauty%20Animal%2C%20quisiera%20consultar%20por%20el%20Pa%C3%B1uelo%20Bandana%20Reversible%20de%20Estilo." target="_blank" rel="noopener noreferrer" data-consulta="Hola Beauty Animal, quisiera consultar por el Pañuelo Bandana Reversible de Estilo." class="enlace-whatsapp-prod">
+                <span>Consultar por WhatsApp</span>
+                <i aria-hidden="true" class="fa-solid fa-arrow-right"></i>
+              </a>
+            </article>
+
+            <!-- Producto 6 -->
+            <article data-foto="img/m4.jpg" class="producto-item" data-categoria="Bienestar" data-nombre="loción refrescante aroma cítrico suave">
+              <span class="producto-cat">BIENESTAR</span>
+              <h3>Loción Refrescante Aroma Cítrico Suave</h3>
+              <p>Neutraliza olores entre baños respetando el olfato sensible de perros y gatos, dejando una fragancia fresca y duradera.</p>
+              <a href="https://wa.me/593979449840?text=Hola%20Beauty%20Animal%2C%20quisiera%20consultar%20por%20la%20Loci%C3%B3n%20Refrescante%20Aroma%20C%C3%ADtrico%20Suave." target="_blank" rel="noopener noreferrer" data-consulta="Hola Beauty Animal, quisiera consultar por la Loción Refrescante Aroma Cítrico Suave." class="enlace-whatsapp-prod">
+                <span>Consultar por WhatsApp</span>
+                <i aria-hidden="true" class="fa-solid fa-arrow-right"></i>
+              </a>
+            </article>
+          </div>
+
+          <p class="tienda-nota-final">
+            Catálogo orientativo. Consulta marcas, precios y disponibilidad. Sin compras ni pagos en esta web.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+ <!-- ==================== PESTAÑA: NOSOTROS ==================== -->
+<section id="nosotros" class="nosotros">
+  <div class="nosotros-contenedor">
+    <!-- Columna izquierda: Foto con marco y sello circular -->
+    <div class="nosotros-visual">
+      <div class="nosotros-marco-foto">
+        <img src="img/nosotros.webp" width="1024" height="1024" decoding="async" loading="lazy" alt="Vista de un salón de peluquería canina">
+      </div>
+
+      <div class="sello-nosotros">
+        <i aria-hidden="true" class="fa-solid fa-paw"></i>
+        <span>Cuidado<br>con amor</span>
+      </div>
+    </div>
+
+    <!-- Columna derecha: Historia, Misión, Visión y Propuesta de Valor -->
+    <div class="nosotros-texto">
+      <p class="subetiqueta-seccion">04 / SOMOS BEAUTY ANIMAL</p>
+
+      <h2 class="titulo-seccion nosotros-titulo">
+        No solo cuidamos<br>
+        su pelo.<br>
+        <span class="texto-naranja">Cuidamos su confianza.</span>
+      </h2>
+
+      <div class="nosotros-bloques">
+        <!-- Historia -->
+        <article class="nosotros-bloque">
+          <h3 class="nosotros-subtitulo">
+            <i aria-hidden="true" class="fa-solid fa-book-open"></i> Historia
+          </h3>
+          <ul class="nosotros-lista">
+            <li>Nacimos con el propósito de ofrecer un espacio cercano y profesional para el cuidado de las mascotas y sus familias.</li>
+            <li>Construimos cada atención sobre la paciencia, el respeto al ritmo del animal y el vínculo de confianza.</li>
+          </ul>
+        </article>
+
+        <!-- Misión -->
+        <article class="nosotros-bloque">
+          <h3 class="nosotros-subtitulo">
+            <i aria-hidden="true" class="fa-solid fa-heart-pulse"></i> Misión
+          </h3>
+          <ul class="nosotros-lista">
+            <li>Brindar a los propietarios de mascotas (principalmente perros y gatos) en Machala opciones accesibles y confiables de cuidado estético, higiene, spa y bienestar animal, respaldadas por una identidad visual coherente y una plataforma web informativa que facilite conocer sus servicios y productos básicos de aseo.</li>
+          </ul>
+        </article>
+
+        <!-- Visión -->
+        <article class="nosotros-bloque">
+          <h3 class="nosotros-subtitulo">
+            <i aria-hidden="true" class="fa-solid fa-compass"></i> Visión
+          </h3>
+          <ul class="nosotros-lista">
+            <li>Consolidar a Beauty Animal como una marca reconocida y bien posicionada en Machala por su imagen profesional y su enfoque en el bienestar animal, proyectando a futuro la habilitación de un espacio físico para la atención presencial de sus tratamientos.</li>
+          </ul>
+        </article>
+
+        <!-- Propuesta de valor -->
+        <article class="nosotros-bloque">
+          <h3 class="nosotros-subtitulo">
+            <i aria-hidden="true" class="fa-solid fa-star"></i> Propuesta de valor
+          </h3>
+          <ul class="nosotros-lista">
+            <li>Atención libre de prisas: escuchamos las necesidades de cada mascota y respetamos sus tiempos.</li>
+            <li>Bienestar primero: combinamos cuidado profesional, productos adecuados y un ambiente sereno.</li>
+          </ul>
+        </article>
+      </div>
+
+      <div class="nosotros-pilares">
+        <div class="pilar-item">
+          <i aria-hidden="true" class="fa-regular fa-heart"></i>
+          <span>Cariño de verdad</span>
+        </div>
+        <div class="pilar-item">
+          <i aria-hidden="true" class="fa-solid fa-shield-heart"></i>
+          <span>Bienestar primero</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+  <!-- ==================== PESTAÑA: CONTACTOS ==================== -->
+  <section id="contacto" class="contacto">
+    <!-- Parte 1: Llamado a WhatsApp sobre fondo amarillo -->
+    <div class="contacto-hero">
+      <div class="contacto-hero-contenedor">
+        <p class="subetiqueta-seccion centrado">CONTACTO · MACHALA, ECUADOR</p>
+
+        <h2 class="titulo-seccion contacto-titulo">
+          <i aria-hidden="true" class="fa-solid fa-paw huella-lateral-izq"></i>
+          ¿Le regalamos<br>
+          un día de mimos?
+        </h2>
+
+        <p class="contacto-subtitulo">
+          Beauty Animal es una propuesta académica de Machala.<br>
+          Consulta por WhatsApp los servicios, los precios y los horarios disponibles.
+        </p>
+
+        <a href="https://wa.me/593979449840?text=Hola%20Beauty%20Animal%2C%20quisiera%20consultar%20disponibilidad%20y%20precios%20para%20mi%20mascota." target="_blank" rel="noopener noreferrer" data-consulta="Hola Beauty Animal, quisiera consultar disponibilidad y precios para mi mascota." class="btn-naranja btn-lg">
+          <i aria-hidden="true" class="fa-regular fa-comment"></i>
+          <span>Consultar por WhatsApp</span>
+          <i aria-hidden="true" class="fa-solid fa-arrow-right flecha-diag"></i>
+        </a>
+
+        <p class="contacto-horario">
+          <i aria-hidden="true" class="fa-regular fa-clock"></i>
+          <span>Atención con cita previa · Horarios a consultar</span>
+        </p>
+      </div>
+    </div>
+
+    <!-- Parte 2: Antes de tu visita + Condiciones de atención -->
+    <div class="visita-bloque">
+      <div class="visita-contenedor">
+        <p class="subetiqueta-seccion">ANTES DE TU VISITA</p>
+
+        <h2 class="titulo-seccion visita-titulo">
+          Una buena experiencia<br>
+          empieza con información.
+        </h2>
+
+        <div class="pasos-grid">
+          <article class="paso-item">
+            <span class="paso-numero">01</span>
+            <h3>Cuéntanos sobre tu mascota</h3>
+            <p>Indica el servicio, su tamaño, tipo de pelaje y cualquier necesidad especial.</p>
+          </article>
+
+          <article class="paso-item">
+            <span class="paso-numero">02</span>
+            <h3>Confirma los detalles</h3>
+            <p>Consulta precio y horario por WhatsApp. La cita solo queda reservada cuando el equipo la confirma.</p>
+          </article>
+
+          <article class="paso-item">
+            <span class="paso-numero">03</span>
+            <h3>Ven con tranquilidad</h3>
+            <p>Avísanos si necesitas cambiar tu cita para poder reorganizar la atención.</p>
+          </article>
+        </div>
+
+        <!-- Acordeón de condiciones de atención -->
+        <div id="condiciones" class="condiciones-box">
+          <h3 class="condiciones-titulo">
+            <i aria-hidden="true" class="fa-regular fa-heart"></i>
+            <span>Condiciones de atención</span>
+          </h3>
+
+          <div class="acordeon-lista">
+            <div class="acordeon-item abierto">
+              <button type="button" class="acordeon-trigger" aria-expanded="true">
+                <span><i aria-hidden="true" class="fa-solid fa-caret-down"></i> Reservas, precios y disponibilidad</span>
+              </button>
+              <div class="acordeon-panel">
+                <p>Las solicitudes se gestionan por los canales de contacto de Beauty Animal. Enviar una consulta no garantiza una cita ni disponibilidad de productos. El equipo confirma el horario, el servicio y el precio antes de la atención. Esta web no procesa pedidos, pagos ni reservas automáticas.</p>
+              </div>
+            </div>
+
+            <div class="acordeon-item">
+              <button type="button" class="acordeon-trigger" aria-expanded="false">
+                <span><i aria-hidden="true" class="fa-solid fa-caret-right"></i> Salud y bienestar de tu mascota</span>
+              </button>
+              <div class="acordeon-panel">
+                <p>Comunica alergias, condiciones de salud, sensibilidad y comportamiento antes de la sesión. El bienestar es prioritario: se podrá adaptar o interrumpir el servicio si la mascota presenta malestar. El cuidado estético no sustituye una consulta veterinaria.</p>
+              </div>
+            </div>
+
+            <div class="acordeon-item">
+              <button type="button" class="acordeon-trigger" aria-expanded="false">
+                <span><i aria-hidden="true" class="fa-solid fa-caret-right"></i> Cambios de cita y cuidado del pelaje</span>
+              </button>
+              <div class="acordeon-panel">
+                <p>Si no puedes asistir, informa al equipo lo antes posible. El acabado y la duración dependen del estado del manto y de la tolerancia de cada mascota. Cualquier cuidado adicional debe acordarse contigo antes de realizarlo.</p>
+              </div>
+            </div>
+
+            <div class="acordeon-item">
+              <button type="button" class="acordeon-trigger" aria-expanded="false">
+                <span><i aria-hidden="true" class="fa-solid fa-caret-right"></i> Catálogo e imágenes</span>
+              </button>
+              <div class="acordeon-panel">
+                <p>Las fotografías de servicios y productos son referenciales e ilustrativas. La disponibilidad y presentaciones pueden variar según stock.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== PIE DE PÁGINA (FOOTER) ==================== -->
+  </main>
+  <footer class="footer">
+    <div class="footer-contenedor">
+      <div class="footer-grid">
+        <!-- Columna 1: Marca -->
+        <div class="footer-col-marca">
+          <a href="#inicio" class="footer-logo">
+            <i aria-hidden="true" class="fa-solid fa-paw"></i>
+            <span>Beauty Animal</span>
+          </a>
+          <p class="footer-lema">
+            Mucho más que un buen corte.<br>
+            Cuidado, calma y cariño para tu mascota.
+          </p>
+          <div class="footer-sociales">
+            <a href="https://wa.me/593979449840?text=Hola%20Beauty%20Animal%2C%20quisiera%20consultar." target="_blank" rel="noopener noreferrer" data-consulta="Hola Beauty Animal, quisiera consultar." aria-label="WhatsApp">
+              <i aria-hidden="true" class="fa-regular fa-comment"></i>
+            </a>
+          </div>
+        </div>
+
+        <!-- Columna 2: Explora -->
+        <div class="footer-col">
+          <h4>Explora</h4>
+          <ul>
+            <li><a href="#inicio">Inicio</a></li>
+            <li><a href="#servicios">Servicios</a></li>
+            <li><a href="#tienda">Tienda</a></li>
+            <li><a href="#nosotros">Nosotros</a></li>
+            <li><a href="#contacto">Contacto</a></li>
+          </ul>
+        </div>
+
+        <!-- Columna 3: Te esperamos -->
+        <div class="footer-col">
+          <h4>Te esperamos</h4>
+          <p>Atención con cita previa.</p>
+          <p>Consulta los días y horarios disponibles por WhatsApp.</p>
+          <a href="https://wa.me/593979449840?text=Hola%20Beauty%20Animal%2C%20quisiera%20consultar%20d%C3%ADas%20y%20horarios%20disponibles." target="_blank" rel="noopener noreferrer" data-consulta="Hola Beauty Animal, quisiera consultar días y horarios disponibles." class="footer-enlace-dorado">
+            <span>Consultar horarios</span>
+            <i aria-hidden="true" class="fa-solid fa-arrow-right"></i>
+          </a>
+        </div>
+
+        <!-- Columna 4: Todo empieza con un hola -->
+        <div class="footer-col">
+          <h4>Todo empieza con un hola</h4>
+          <p>
+            Cuéntanos qué necesita tu mascota.<br>
+            Te orientamos con mucho gusto.
+          </p>
+          <a href="https://wa.me/593979449840?text=Hola%20Beauty%20Animal%2C%20me%20gustar%C3%ADa%20orientaci%C3%B3n%20para%20mi%20mascota." target="_blank" rel="noopener noreferrer" data-consulta="Hola Beauty Animal, me gustaría orientación para mi mascota." class="footer-enlace-dorado">
+            <span>Hablemos</span>
+            <i aria-hidden="true" class="fa-solid fa-arrow-right"></i>
+          </a>
+        </div>
+      </div>
+
+      <div class="footer-base">
+        <span>© 2026 Beauty Animal. Cuidado con amor.</span>
+        <a href="#condiciones">Términos y condiciones de atención</a>
+      </div>
+    </div>
+  </footer>
+
+
+
+
+  <!-- ==================== BOTÓN FLOTANTE WHATSAPP ==================== -->
+  <a href="https://wa.me/593979449840?text=Hola%20Beauty%20Animal%2C%20tengo%20una%20consulta." target="_blank" rel="noopener noreferrer" data-consulta="Hola Beauty Animal, tengo una consulta."
+     class="btn-whatsapp-flotante" aria-label="Consultar por WhatsApp">
+    <i aria-hidden="true" class="fa-regular fa-comment"></i>
+  </a>
+
+  <dialog id="detalle" aria-labelledby="detalle-titulo">
+    <form method="dialog"><button class="cerrar" aria-label="Cerrar" type="submit">×</button></form>
+    <img id="detalle-img" alt="">
+    <h2 id="detalle-titulo"></h2>
+    <p id="detalle-texto"></p>
+    <a class="btn-naranja" id="detalle-consulta" href="#consulta">Consultar por WhatsApp</a>
+  </dialog>
+  <dialog id="consulta" aria-labelledby="consulta-titulo">
+    <form method="dialog"><button class="cerrar" aria-label="Cerrar" type="submit">×</button></form>
+    <p class="subetiqueta-seccion">Beauty Animal · Machala</p>
+    <h2 id="consulta-titulo">Tu consulta</h2>
+    <p id="mensaje"></p>
+    <p>Esta es una demostración. El envío por WhatsApp se habilitará cuando se confirme el número de atención.</p>
+    <form method="dialog"><button class="btn-naranja" type="submit">Volver</button></form>
+  </dialog>
+  <script src="js/carrusel.js"></script>
+</body>
+</html>
